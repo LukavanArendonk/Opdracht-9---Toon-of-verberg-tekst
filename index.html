@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verberg en toon tekst</title>
+</head>
+<body>
+
+    <p id="mijnParagraaf">
+        Dit is een paragraaf. Klik op de knoppen om mij te verbergen of weer te tonen!
+    </p>
+
+    <button onclick="verberg_tekst()">Verberg tekst</button>
+    <button onclick="toon_tekst()">Toon tekst</button>
+
+    <script>
+        function verberg_tekst() {
+            document.getElementById("mijnParagraaf").style.display = "none";
+        }
+
+        function toon_tekst() {
+            document.getElementById("mijnParagraaf").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
